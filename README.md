@@ -2,11 +2,11 @@ HR Analytics & Employee Attrition Analysis
 
 This project focuses on analysing employee data to understand workforce demographics, employee distribution, attrition patterns and department-wise workforce trends. The interactive Power BI dashboard aims to provide insights that support HR reporting and workforce planning.
 
-📌 Objective
+📌 OBJECTIVE
 
 To analyse employee demographics, workforce distribution and attrition trends to identify patterns in employee turnover and support data-driven HR decisions.
 
-📊 Key Features
+📊 KEY FEATURES
 
 Employee headcount and workforce distribution analysis.
 
@@ -22,7 +22,7 @@ Employee turnover monitoring using Excel reports.
 
 Interactive Power BI dashboard featuring key HR KPIs.
 
-🛠 Tools & Skills Used
+🛠 TOOLS & SKILLS USED
 
 Microsoft Excel (Data cleaning, Pivot Tables, charts and Conditional Formatting)
 
@@ -30,7 +30,7 @@ SQL (Data querying, JOINs, aggregate functions and HR analysis)
 
 Power BI (Data modelling, DAX, dashboard development and visualisation)
 
-📂 Planned Files in This Repository
+📂 PLANNED FILES IN THIS REPOSITORY
 
 employee_dataset.csv → Employee dataset
 
@@ -44,6 +44,6 @@ dashboard_preview.png → Dashboard screenshot
 
 README.md → Project documentation
 
-🚧 Project Status
+🚧 PROJECT STATUS
 
 In Progress — Employee data analysis, HR reporting and dashboard development are being completed incrementally.
